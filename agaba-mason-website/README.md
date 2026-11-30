@@ -33,4 +33,4 @@ The project uses Google Fonts, Font Awesome 6 Free CSS and ideas from the follow
 - https://github.com/edkaydev/claude-frontend-skills
 - https://github.com/edkaydev/material-design-3-ui-skill
 
-No CSS or JS framework, pre-made template, or JavaScript library is used. This is an AI-assisted draft. The student must review, customise, test, understand and properly disclose AI assistance according to the lecturer's requirements.
+No CSS or JS framework, pre-made template, or JavaScript library is used. 
