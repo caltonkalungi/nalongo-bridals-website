@@ -1,6 +1,6 @@
 # Project Reflection
 
-**Student:** Agaba Mason Junior  
+**Student:** Kalungi Calton  
 **Project:** Nalongo Bridals website
 
 ## a. What makes the client better than competitors, and how does the site advertise that?
