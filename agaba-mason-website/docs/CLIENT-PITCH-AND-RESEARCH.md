@@ -1,6 +1,6 @@
 # Nalongo Bridals — Client Pitch, Discovery & Design Record
 
-**Student / developer:** Agaba Mason Junior  
+**Student / developer:** Kalungi Calton  
 **Agency:** KampalaCraft Studio — Junior Web Developer  
 **Client prospect:** Nalongo Bridals, Ham Shopping Grounds, Kampala  
 **Prepared:** 30 November 2026  
@@ -12,7 +12,7 @@
 
 Hello Nalongo Bridals team,
 
-I am Agaba Mason Junior, a Junior Web Developer with KampalaCraft Studio. I would like to create a simple, mobile-friendly website that gives customers one clear place to discover your bridal and traditional collections, compare the buy and hire routes, plan an occasion and contact your shop. The site is intended to support the social channels you already use, not replace them. It will direct visitors to your WhatsApp and social pages, help customers understand where to find your shop units, and make it easier to ask about fittings, sizes, availability and delivery.
+I am Kalungi Calton, a Junior Web Developer with KampalaCraft Studio. I would like to create a simple, mobile-friendly website that gives customers one clear place to discover your bridal and traditional collections, compare the buy and hire routes, plan an occasion and contact your shop. The site is intended to support the social channels you already use, not replace them. It will direct visitors to your WhatsApp and social pages, help customers understand where to find your shop units, and make it easier to ask about fittings, sizes, availability and delivery.
 
 Before publishing, I would like to confirm your products, prices, opening hours, contact details, images and preferred customer journey with you. You will have the opportunity to review the wording and approve the photographs and public contact details.
 
