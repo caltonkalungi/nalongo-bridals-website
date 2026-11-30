@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-labelledby="title desc">
+  <title id="title">Ivory wedding gown illustration</title>
+  <desc id="desc">An elegant ivory ballgown displayed on a mannequin against a warm champagne studio background.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8efe5"/><stop offset="1" stop-color="#e8d7c6"/></linearGradient><linearGradient id="dress" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset=".55" stop-color="#eadfd5"/><stop offset="1" stop-color="#cdb9a9"/></linearGradient></defs>
+  <rect width="760" height="900" fill="url(#bg)"/><circle cx="380" cy="320" r="255" fill="#fffaf4" opacity=".52"/>
+  <path d="M380 85v115m-58 10c14-27 102-27 116 0l-15 82 64 103 145 386H128l145-386 64-103Z" fill="#6b1d2f" opacity=".08"/>
+  <path d="M350 211c8-22 52-22 60 0l-8 35 24 51-46 51-46-51 24-51Z" fill="url(#dress)" stroke="#c5b4a5" stroke-width="3"/>
+  <path d="M350 250 285 340 90 790q290 66 580 0L475 340l-65-90-30 48Z" fill="url(#dress)" stroke="#c5b4a5" stroke-width="3"/>
+  <path d="M380 286 320 390l-18 400m78-504 78 104 20 400M275 488q105 55 210 0M226 630q154 77 308 0" fill="none" stroke="#c6b29f" stroke-width="3" opacity=".65"/>
+  <path d="M349 215q31 28 62 0M380 278v70" fill="none" stroke="#c59b27" stroke-width="4"/>
+  <g fill="#c59b27"><circle cx="380" cy="371" r="5"/><circle cx="365" cy="400" r="4"/><circle cx="395" cy="426" r="4"/><circle cx="350" cy="456" r="4"/><circle cx="411" cy="480" r="4"/></g>
+  <path d="M80 830h600" stroke="#b9a18d" stroke-width="2"/><text x="380" y="870" text-anchor="middle" fill="#6b1d2f" font-family="Georgia,serif" font-size="23" letter-spacing="5">THE BRIDAL EDIT</text>
+</svg>

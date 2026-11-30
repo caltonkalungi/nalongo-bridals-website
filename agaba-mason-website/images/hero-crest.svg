@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Nalongo Bridals crest</title>
+  <desc id="desc">A stylised bridal dress framed by an arch, laurel leaves and a gold circular border.</desc>
+  <circle cx="80" cy="80" r="74" fill="#fffbf7" stroke="#c59b27" stroke-width="2"/>
+  <path d="M80 18C48 18 29 42 29 74c0 29 23 53 51 68 28-15 51-39 51-68 0-32-19-56-51-56Z" fill="#f6efe8" stroke="#6b1d2f" stroke-width="2"/>
+  <path d="M68 46c2-10 22-10 24 0l-4 12 13 22 15 34H44l15-34 13-22-4-12Z" fill="#6b1d2f"/>
+  <path d="m68 53 12 11 12-11M80 64v48" fill="none" stroke="#e8d49a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40 59c-15-9-17-22-8-29 10 0 18 9 19 21m69 8c15-9 17-22 8-29-10 0-18 9-19 21" fill="none" stroke="#c59b27" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="80" cy="13" r="4" fill="#c59b27"/>
+  <path d="M23 80h9m96 0h9" stroke="#c59b27" stroke-width="1.5"/>
+</svg>

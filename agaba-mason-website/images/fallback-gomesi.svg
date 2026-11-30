@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-labelledby="title desc">
+  <title id="title">Traditional Ugandan Gomesi illustration</title>
+  <desc id="desc">A richly coloured long Gomesi with broad sash and traditional neckline shown against a soft warm background.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f4e8dc"/><stop offset="1" stop-color="#e8d3c5"/></linearGradient><linearGradient id="cloth" x2="1" y2=".3"><stop stop-color="#79243c"/><stop offset=".5" stop-color="#a84657"/><stop offset="1" stop-color="#52182e"/></linearGradient></defs>
+  <rect width="760" height="900" fill="url(#bg)"/><circle cx="380" cy="340" r="245" fill="#fffaf4" opacity=".45"/>
+  <path d="M380 120v84m-52 12c12-25 112-25 124 0l-12 90 70 110 100 340H150l100-340 70-110-12-90Z" fill="url(#cloth)" stroke="#4a1829" stroke-width="4"/>
+  <path d="M328 215q52 42 104 0l-10 78-42 47-42-47Z" fill="#f1dfbd" stroke="#c59b27" stroke-width="4"/>
+  <path d="M250 415q130 63 260 0l-22 82q-108 50-216 0Z" fill="#d8b15e" stroke="#a77b2b" stroke-width="4"/>
+  <path d="M380 340v440M230 610q150 50 300 0M207 700q173 56 346 0" fill="none" stroke="#e7c77f" stroke-width="4" opacity=".75"/>
+  <path d="M270 411q110 51 220 0m-210 98q100 42 200 0" fill="none" stroke="#f7e9c9" stroke-width="3" opacity=".55"/>
+  <path d="M105 825h550" stroke="#b9a18d" stroke-width="2"/><text x="380" y="870" text-anchor="middle" fill="#6b1d2f" font-family="Georgia,serif" font-size="23" letter-spacing="5">CULTURE & CELEBRATION</text>
+</svg>

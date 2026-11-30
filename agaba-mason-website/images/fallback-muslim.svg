@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-labelledby="title desc">
+  <title id="title">Modest bridal ensemble illustration</title>
+  <desc id="desc">A modest ivory bridal dress with long sleeves and a flowing veil, accented with champagne gold details.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8f1e8"/><stop offset="1" stop-color="#e3d2c0"/></linearGradient><linearGradient id="ivory" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#d7c7b7"/></linearGradient></defs>
+  <rect width="760" height="900" fill="url(#bg)"/><circle cx="380" cy="330" r="250" fill="#fffaf4" opacity=".55"/>
+  <path d="M285 160q95-120 190 0l65 275-70 340H290l-70-340Z" fill="#fffdf9" opacity=".45" stroke="#c59b27" stroke-width="3"/>
+  <path d="M355 200q25-25 50 0l-5 42 34 55-54 52-54-52 34-55Z" fill="url(#ivory)" stroke="#c7b6a5" stroke-width="3"/>
+  <path d="M355 230 265 325 180 785q200 55 400 0l-85-460-90-95Z" fill="url(#ivory)" stroke="#c7b6a5" stroke-width="3"/>
+  <path d="M280 335 205 360 125 655l75 22 100-260m180-82 75 25 80 295-75 22-100-260" fill="url(#ivory)" stroke="#c7b6a5" stroke-width="3"/>
+  <path d="M380 350v420M220 600q160 55 320 0" fill="none" stroke="#c59b27" stroke-width="3" opacity=".65"/>
+  <path d="M350 224q30 30 60 0" fill="none" stroke="#c59b27" stroke-width="3"/><circle cx="380" cy="385" r="4" fill="#c59b27"/><circle cx="380" cy="420" r="4" fill="#c59b27"/>
+  <path d="M100 825h560" stroke="#b9a18d" stroke-width="2"/><text x="380" y="870" text-anchor="middle" fill="#6b1d2f" font-family="Georgia,serif" font-size="23" letter-spacing="5">MODEST BRIDAL</text>
+</svg>
